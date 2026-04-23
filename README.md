@@ -208,4 +208,5 @@ Dự án sử dụng bộ dữ liệu **ViHSD** — [HuggingFace](https://huggin
 
 ## 📝 License
 
-[MIT License](LICENSE) — Hoàng Sỹ Việt
+[MIT License](LICENSE) 
+Nguyễn Trọng Việt - Đôn Quốc Thái 
